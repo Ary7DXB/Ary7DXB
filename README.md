@@ -1,57 +1,111 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Aryan Satghare</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ary7dxb"><img src="https://www.gitskins.com/api/section/stats?username=ary7dxb&theme=github-dark&mode=dark" alt="ary7dxb's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=ary7dxb&theme=nightowl&hide_border=true&cache_seconds=86400" alt="ary7dxb's GitHub Streak" width="49%" />
+  <img src="./assets/terminal.gif" width="100%" alt="Aryan Satghare | Final-year Computer Science student | AI and Machine Learning, intelligent robotics, software engineering and UX" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=ary7dxb&theme=github-dark&mode=dark" alt="Top Languages" />
+  <a href="https://www.linkedin.com/in/aryan-satghare-m0gg-y0u/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Ary7DXB/Computer_Science_Universe-Portfolio"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Ary7DXB?tab=repositories"><strong>All repositories</strong></a>
 </p>
+
+## `$ cat about.md`
+
+I'm **Aryan Satghare**, a final-year Computer Science student focused on Artificial Intelligence and Machine Learning. I build intelligent systems that turn complex problems into practical, human-centred solutions.
+
+My work spans machine learning, autonomous robotics, software development and UX design. I enjoy taking ownership of ideas, connecting technical and creative perspectives, and working with teams to move projects from concept to execution.
+
+```yaml
+focus:        Applied AI, machine learning and intelligent systems
+engineering:  Clean architecture, reproducible experiments and reliable software
+perspective:  Human-centred design, creativity and collaborative leadership
+```
+
+## `$ ls ./projects --featured`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ary7DXB/game-data-ml-benchmark"><img src="./assets/project-ml.png" alt="Game Data ML Benchmark: comparative machine learning across 130,339 samples" width="100%" /></a>
+      <br/>
+      <a href="https://github.com/Ary7DXB/game-data-ml-benchmark"><strong>Game Data ML Benchmark</strong></a>
+      <p>Player-skill prediction, match-outcome forecasting and sketch recognition with classical ML, MLPs and CNNs.</p>
+      <sub>Python · Jupyter · Machine learning</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ary7DXB/tmaze-controller-benchmark"><img src="./assets/project-robotics.png" alt="T-Maze Controller Benchmark: 120 controlled navigation trials" width="100%" /></a>
+      <br/>
+      <a href="https://github.com/Ary7DXB/tmaze-controller-benchmark"><strong>T-Maze Controller Benchmark</strong></a>
+      <p>Comparative evaluation of reactive, evolutionary and spiking neural controllers under sensor noise.</p>
+      <sub>Python · NumPy · Webots</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ary7DXB/dual-arm-neural-ik"><img src="./assets/project-ik.png" alt="Dual-Arm Neural IK: shared inverse kinematics model for two robotic arms" width="100%" /></a>
+      <br/>
+      <a href="https://github.com/Ary7DXB/dual-arm-neural-ik"><strong>Dual-Arm Neural IK</strong></a>
+      <p>Neural inverse kinematics for Niryo Ned and Epson SCARA arms, with analytical evaluation and model optimisation.</p>
+      <sub>Python · NumPy · Robotics</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ary7DXB/plytica-chess-analytics"><img src="./assets/project-chess.png" alt="Plytica: streaming chess data analytics" width="100%" /></a>
+      <br/>
+      <a href="https://github.com/Ary7DXB/plytica-chess-analytics"><strong>Plytica Chess Analytics</strong></a>
+      <p>Streaming preprocessing, Parquet storage, player similarity analysis and an interactive desktop interface.</p>
+      <sub>Python · PyArrow · PySide6</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ary7DXB/yahtzee-desktop"><img src="./assets/project-yahtzee.png" alt="Yahtzee Desktop: dice strategy game and heuristic computer opponents" width="100%" /></a>
+      <br/>
+      <a href="https://github.com/Ary7DXB/yahtzee-desktop"><strong>Yahtzee Desktop</strong></a>
+      <p>A layered desktop game with heuristic opponents, local multiplayer, persistence and automated tests.</p>
+      <sub>C# · .NET · Avalonia UI · SQLite</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ary7DXB/Computer_Science_Universe-Portfolio"><img src="./assets/project-universe.png" alt="Computer Science Universe: interactive space-themed portfolio" width="100%" /></a>
+      <br/>
+      <a href="https://github.com/Ary7DXB/Computer_Science_Universe-Portfolio"><strong>Computer Science Universe</strong></a>
+      <p>An interactive solar-system portfolio that maps a résumé into a navigable experience.</p>
+      <sub>JavaScript · Front-end · UX</sub>
+    </td>
+  </tr>
+</table>
+
+**Also explore:** [CPU Scheduler](https://github.com/Ary7DXB/CPUScheduler) · [Sudoku Solver](https://github.com/Ary7DXB/SudokuSolver) · [DormDash E-commerce](https://github.com/Ary7DXB/DormDash-Ecommerce-Site) · [Website Redesign](https://github.com/Ary7DXB/Website-Redesign) · [CryoTaskManager](https://github.com/Ary7DXB/CryoTaskManager)
+
+## `$ cat stack.yml`
+
+| Area | Technologies and methods |
+| :--- | :--- |
+| **Languages** | Python, C#, Java, JavaScript, HTML, CSS, SQL |
+| **AI & data** | NumPy, Pandas, scikit-learn, TensorFlow/Keras, Jupyter, Parquet |
+| **Robotics** | Webots, inverse kinematics, evolutionary algorithms, spiking neural networks |
+| **Software & web** | .NET, Avalonia UI, PySide6, Node.js, Express, MySQL, SQLite |
+| **Tooling & design** | Git, GitHub, VS Code, Figma, automated testing, UX design |
+
+## `$ git activity --year`
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=ary7dxb&theme=github-dark&mode=dark" alt="Aryan Satghare's GitHub Trophies" />
+  <a href="https://github.com/Ary7DXB"><img src="./assets/activity.png" alt="GitHub contribution calendar, total contributions, active days and public repositories. Data is refreshed by the profile workflow." width="100%" /></a>
 </p>
+
+## `$ launch orbit-patrol`
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ary7dxb&theme=github-dark&mode=dark" alt="ary7dxb's Activity Graph" />
+  <img src="./assets/orbit-patrol.gif" alt="Original pixel-art space arcade animation. Signal drones represent recent active days in my GitHub contribution calendar, with contribution totals in the HUD." width="100%" />
 </p>
 
-## 🛠️ Languages & Tools
+<sub>Orbit Patrol is a contribution-powered, retro space-arcade animation, not a playable game. The calendar and animation are refreshed from GitHub activity by GitHub Actions once configured.</sub>
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+## `$ connect`
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+I'm interested in opportunities in AI/ML, software engineering and intelligent systems, especially where technical innovation meets thoughtful design and teamwork.
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/aryan-satghare-m0gg-y0u/"><strong>Connect on LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Ary7DXB/Computer_Science_Universe-Portfolio"><strong>Explore my portfolio</strong></a>
+</p>
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=ary7dxb&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ary7dxb&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=ary7dxb&theme=github-dark&mode=dark" />
-</picture>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Aryan Satghare · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ary7dxb">GitSkins</a></sub></p>
+<p align="center"><sub>ary7dxb@mission-control:~$ <strong>build something that matters.</strong></sub></p>
